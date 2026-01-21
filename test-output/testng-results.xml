@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Navigated to Login Page]]>
+    </line>
+    <line>
+      <![CDATA[Navigated to Home Page]]>
+    </line>
+    <line>
+      <![CDATA[Leave Added: Personal]]>
+    </line>
+    <line>
+      <![CDATA[Leave Edited:- PERSONAL LEAVE]]>
+    </line>
+    <line>
+      <![CDATA[Leave is Deleted:- PERSONAL LEAVE]]>
+    </line>
+    <line>
+      <![CDATA[Logged Out Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Navigated to Login Page]]>
+    </line>
+    <line>
+      <![CDATA[Navigated to Home Page]]>
+    </line>
+    <line>
+      <![CDATA[User Added: Akhaya]]>
+    </line>
+    <line>
+      <![CDATA[User Edited Akshaya]]>
+    </line>
+    <line>
+      <![CDATA[text of alert is : Are you sure you want to delete this user account?]]>
+    </line>
+    <line>
+      <![CDATA[Logged Out Successfully]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-01-20T11:41:41 IST" name="Suite" finished-at="2026-01-20T11:43:01 IST" duration-ms="79828">
+    <groups>
+    </groups>
+    <test started-at="2026-01-20T11:41:41 IST" name="ChromeTest" finished-at="2026-01-20T11:43:01 IST" duration-ms="79828">
+      <class name="testcases.TC4_Create_Edit_DeleteUser">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testcases.TC4_Create_Edit_DeleteUser@43c1b556]" started-at="2026-01-20T11:42:27 IST" name="setup" finished-at="2026-01-20T11:42:34 IST" duration-ms="7519" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[CHROME]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objectIntialisation()[pri:0, instance:testcases.TC4_Create_Edit_DeleteUser@43c1b556]" started-at="2026-01-20T11:42:34 IST" name="objectIntialisation" finished-at="2026-01-20T11:42:34 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectIntialisation -->
+        <test-method signature="login()[pri:0, instance:testcases.TC4_Create_Edit_DeleteUser@43c1b556]" started-at="2026-01-20T11:42:34 IST" name="login" finished-at="2026-01-20T11:42:35 IST" duration-ms="763" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Navigated to Login Page]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="objectIntialisation()[pri:0, instance:testcases.TC4_Create_Edit_DeleteUser@43c1b556]" started-at="2026-01-20T11:42:35 IST" name="objectIntialisation" finished-at="2026-01-20T11:42:35 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectIntialisation -->
+        <test-method signature="create_User()[pri:0, instance:testcases.TC4_Create_Edit_DeleteUser@43c1b556]" started-at="2026-01-20T11:42:35 IST" name="create_User" finished-at="2026-01-20T11:42:51 IST" depends-on-methods="testcases.TC4_Create_Edit_DeleteUser.login" duration-ms="16150" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Navigated to Home Page]]>
+            </line>
+            <line>
+              <![CDATA[User Added: Akhaya]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create_User -->
+        <test-method is-config="true" signature="objectIntialisation()[pri:0, instance:testcases.TC4_Create_Edit_DeleteUser@43c1b556]" started-at="2026-01-20T11:42:51 IST" name="objectIntialisation" finished-at="2026-01-20T11:42:51 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectIntialisation -->
+        <test-method signature="edit_User()[pri:0, instance:testcases.TC4_Create_Edit_DeleteUser@43c1b556]" started-at="2026-01-20T11:42:51 IST" name="edit_User" finished-at="2026-01-20T11:42:58 IST" depends-on-methods="testcases.TC4_Create_Edit_DeleteUser.create_User" duration-ms="6090" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[User Edited Akshaya]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- edit_User -->
+        <test-method is-config="true" signature="objectIntialisation()[pri:0, instance:testcases.TC4_Create_Edit_DeleteUser@43c1b556]" started-at="2026-01-20T11:42:58 IST" name="objectIntialisation" finished-at="2026-01-20T11:42:58 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectIntialisation -->
+        <test-method signature="delete_User()[pri:0, instance:testcases.TC4_Create_Edit_DeleteUser@43c1b556]" started-at="2026-01-20T11:42:58 IST" name="delete_User" finished-at="2026-01-20T11:43:00 IST" depends-on-methods="testcases.TC4_Create_Edit_DeleteUser.edit_User" duration-ms="2018" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[text of alert is : Are you sure you want to delete this user account?]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- delete_User -->
+        <test-method is-config="true" signature="objectIntialisation()[pri:0, instance:testcases.TC4_Create_Edit_DeleteUser@43c1b556]" started-at="2026-01-20T11:43:00 IST" name="objectIntialisation" finished-at="2026-01-20T11:43:00 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectIntialisation -->
+        <test-method signature="logout()[pri:0, instance:testcases.TC4_Create_Edit_DeleteUser@43c1b556]" started-at="2026-01-20T11:43:00 IST" name="logout" finished-at="2026-01-20T11:43:01 IST" depends-on-methods="testcases.TC4_Create_Edit_DeleteUser.delete_User" duration-ms="1245" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged Out Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testcases.TC4_Create_Edit_DeleteUser@43c1b556]" started-at="2026-01-20T11:43:01 IST" name="teardown" finished-at="2026-01-20T11:43:01 IST" duration-ms="518" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testcases.TC4_Create_Edit_DeleteUser -->
+      <class name="testcases.TC3_Create_Edit_DeleteLeave">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testcases.TC3_Create_Edit_DeleteLeave@69453e37]" started-at="2026-01-20T11:41:42 IST" name="setup" finished-at="2026-01-20T11:41:51 IST" duration-ms="9460" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[CHROME]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objectIntialisation()[pri:0, instance:testcases.TC3_Create_Edit_DeleteLeave@69453e37]" started-at="2026-01-20T11:41:51 IST" name="objectIntialisation" finished-at="2026-01-20T11:41:51 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectIntialisation -->
+        <test-method signature="login()[pri:0, instance:testcases.TC3_Create_Edit_DeleteLeave@69453e37]" started-at="2026-01-20T11:41:51 IST" name="login" finished-at="2026-01-20T11:41:53 IST" duration-ms="1890" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Navigated to Login Page]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="objectIntialisation()[pri:0, instance:testcases.TC3_Create_Edit_DeleteLeave@69453e37]" started-at="2026-01-20T11:41:53 IST" name="objectIntialisation" finished-at="2026-01-20T11:41:53 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectIntialisation -->
+        <test-method signature="create_Leave()[pri:0, instance:testcases.TC3_Create_Edit_DeleteLeave@69453e37]" started-at="2026-01-20T11:41:53 IST" name="create_Leave" finished-at="2026-01-20T11:42:14 IST" depends-on-methods="testcases.TC3_Create_Edit_DeleteLeave.login" duration-ms="20820" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Navigated to Home Page]]>
+            </line>
+            <line>
+              <![CDATA[Leave Added: Personal]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create_Leave -->
+        <test-method is-config="true" signature="objectIntialisation()[pri:0, instance:testcases.TC3_Create_Edit_DeleteLeave@69453e37]" started-at="2026-01-20T11:42:14 IST" name="objectIntialisation" finished-at="2026-01-20T11:42:14 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectIntialisation -->
+        <test-method signature="edit_Leave()[pri:0, instance:testcases.TC3_Create_Edit_DeleteLeave@69453e37]" started-at="2026-01-20T11:42:14 IST" name="edit_Leave" finished-at="2026-01-20T11:42:18 IST" depends-on-methods="testcases.TC3_Create_Edit_DeleteLeave.create_Leave" duration-ms="4335" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Leave Edited:- PERSONAL LEAVE]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- edit_Leave -->
+        <test-method is-config="true" signature="objectIntialisation()[pri:0, instance:testcases.TC3_Create_Edit_DeleteLeave@69453e37]" started-at="2026-01-20T11:42:18 IST" name="objectIntialisation" finished-at="2026-01-20T11:42:18 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectIntialisation -->
+        <test-method signature="delete_Leave()[pri:0, instance:testcases.TC3_Create_Edit_DeleteLeave@69453e37]" started-at="2026-01-20T11:42:18 IST" name="delete_Leave" finished-at="2026-01-20T11:42:25 IST" depends-on-methods="testcases.TC3_Create_Edit_DeleteLeave.edit_Leave" duration-ms="6437" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Leave is Deleted:- PERSONAL LEAVE]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- delete_Leave -->
+        <test-method is-config="true" signature="objectIntialisation()[pri:0, instance:testcases.TC3_Create_Edit_DeleteLeave@69453e37]" started-at="2026-01-20T11:42:25 IST" name="objectIntialisation" finished-at="2026-01-20T11:42:25 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectIntialisation -->
+        <test-method signature="logout()[pri:0, instance:testcases.TC3_Create_Edit_DeleteLeave@69453e37]" started-at="2026-01-20T11:42:25 IST" name="logout" finished-at="2026-01-20T11:42:27 IST" depends-on-methods="testcases.TC3_Create_Edit_DeleteLeave.delete_Leave" duration-ms="1860" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged Out Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testcases.TC3_Create_Edit_DeleteLeave@69453e37]" started-at="2026-01-20T11:42:27 IST" name="teardown" finished-at="2026-01-20T11:42:27 IST" duration-ms="358" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testcases.TC3_Create_Edit_DeleteLeave -->
+    </test> <!-- ChromeTest -->
+  </suite> <!-- Suite -->
+</testng-results>
