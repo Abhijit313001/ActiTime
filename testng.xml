@@ -7,10 +7,10 @@
    <test thread-count="5" name="ChromeTest">
   <parameter name="browser" value="CHROME"></parameter>
     <classes>
+    <class name="testcases.TC1_Create_Edit_DeleteCustomer"/>
+    <class name="testcases.TC4_Create_Edit_DeleteUser"/>
     <class name="testcases.TC2_Create_Edit_DeleteWorkType"/>
-     <class name="testcases.TC1_Create_Edit_DeleteCustomer"/>
       <class name="testcases.TC3_Create_Edit_DeleteLeave"/>
-     <class name="testcases.TC4_Create_Edit_DeleteUser"/>
     </classes>
   </test> 
   

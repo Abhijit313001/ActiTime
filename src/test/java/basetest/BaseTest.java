@@ -15,6 +15,7 @@ import org.testng.annotations.Parameters;
 
 import autoconstant.Autoconstant;
 import basepage.BasePage;
+import io.github.bonigarcia.wdm.WebDriverManager;
 import pages.CreateCustomerPage;
 import pages.CreateLeaveTypePage;
 import pages.CreateTypeOfWork;
@@ -44,14 +45,17 @@ public class BaseTest extends BasePage implements Autoconstant  {
 	{
 		if(browser.equalsIgnoreCase("CHROME"))
 		{
+			WebDriverManager.chromedriver().setup();
 			driver = new ChromeDriver();
 		}
 		else if(browser.equalsIgnoreCase("EDGE"))
 		{
+			WebDriverManager.edgedriver().setup();
 			driver = new EdgeDriver();
 		}
 		else if(browser.equalsIgnoreCase("FIREFOX"))
 		{
+			WebDriverManager.firefoxdriver().setup();
 			driver = new FirefoxDriver();
 		}
 		

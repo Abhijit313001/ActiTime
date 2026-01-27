@@ -1,0 +1,324 @@
+<html>
+<head>
+<title>TestNG:  ChromeTest</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>ChromeTest</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>20/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Jan 23 03:59:24 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>137 seconds (137438 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testcases.TC1_Create_Edit_DeleteCustomer.create_customer()'><b>create_customer</b><br>Test class: testcases.TC1_Create_Edit_DeleteCustomer<br/>
+<a href="#Output-1845137754" onClick='toggleBox("Output-1845137754", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1845137754" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1845137754">
+Navigated to Home Page<br/>
+Customer Added: abhijit<br/>
+</div>
+</td>
+<td></td>
+<td>16</td>
+<td>testcases.TC1_Create_Edit_DeleteCustomer@4afcd809</td></tr>
+<tr>
+<td title='testcases.TC2_Create_Edit_DeleteWorkType.edit_Work()'><b>edit_Work</b><br>Test class: testcases.TC2_Create_Edit_DeleteWorkType<br/>
+<a href="#Output-131225875" onClick='toggleBox("Output-131225875", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-131225875" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-131225875">
+Work is Edited- ASSIGNMENT<br/>
+</div>
+</td>
+<td></td>
+<td>3</td>
+<td>testcases.TC2_Create_Edit_DeleteWorkType@75d4a5c2</td></tr>
+<tr>
+<td title='testcases.TC2_Create_Edit_DeleteWorkType.create_Work()'><b>create_Work</b><br>Test class: testcases.TC2_Create_Edit_DeleteWorkType<br/>
+<a href="#Output-686721068" onClick='toggleBox("Output-686721068", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-686721068" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-686721068">
+Navigated to Home Page<br/>
+Work Added:- Assignment<br/>
+</div>
+</td>
+<td></td>
+<td>13</td>
+<td>testcases.TC2_Create_Edit_DeleteWorkType@75d4a5c2</td></tr>
+<tr>
+<td title='testcases.TC4_Create_Edit_DeleteUser.create_User()'><b>create_User</b><br>Test class: testcases.TC4_Create_Edit_DeleteUser<br/>
+<a href="#Output-685827172" onClick='toggleBox("Output-685827172", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-685827172" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-685827172">
+Navigated to Home Page<br/>
+User Added: Akhaya<br/>
+</div>
+</td>
+<td></td>
+<td>17</td>
+<td>testcases.TC4_Create_Edit_DeleteUser@7c7a06ec</td></tr>
+<tr>
+<td title='testcases.TC3_Create_Edit_DeleteLeave.logout()'><b>logout</b><br>Test class: testcases.TC3_Create_Edit_DeleteLeave<br/>
+<a href="#Output-1694609669" onClick='toggleBox("Output-1694609669", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1694609669" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1694609669">
+Logged Out Successfully<br/>
+</div>
+</td>
+<td></td>
+<td>1</td>
+<td>testcases.TC3_Create_Edit_DeleteLeave@557caf28</td></tr>
+<tr>
+<td title='testcases.TC3_Create_Edit_DeleteLeave.delete_Leave()'><b>delete_Leave</b><br>Test class: testcases.TC3_Create_Edit_DeleteLeave<br/>
+<a href="#Output-1329602599" onClick='toggleBox("Output-1329602599", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1329602599" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1329602599">
+Leave is Deleted:- PERSONAL LEAVE<br/>
+</div>
+</td>
+<td></td>
+<td>5</td>
+<td>testcases.TC3_Create_Edit_DeleteLeave@557caf28</td></tr>
+<tr>
+<td title='testcases.TC4_Create_Edit_DeleteUser.login()'><b>login</b><br>Test class: testcases.TC4_Create_Edit_DeleteUser<br/>
+<a href="#Output-546242567" onClick='toggleBox("Output-546242567", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-546242567" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-546242567">
+Navigated to Login Page<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testcases.TC4_Create_Edit_DeleteUser@7c7a06ec</td></tr>
+<tr>
+<td title='testcases.TC4_Create_Edit_DeleteUser.edit_User()'><b>edit_User</b><br>Test class: testcases.TC4_Create_Edit_DeleteUser<br/>
+<a href="#Output-452236638" onClick='toggleBox("Output-452236638", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-452236638" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-452236638">
+User Edited Akshaya<br/>
+</div>
+</td>
+<td></td>
+<td>5</td>
+<td>testcases.TC4_Create_Edit_DeleteUser@7c7a06ec</td></tr>
+<tr>
+<td title='testcases.TC2_Create_Edit_DeleteWorkType.login()'><b>login</b><br>Test class: testcases.TC2_Create_Edit_DeleteWorkType<br/>
+<a href="#Output-1562221939" onClick='toggleBox("Output-1562221939", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1562221939" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1562221939">
+Navigated to Login Page<br/>
+</div>
+</td>
+<td></td>
+<td>3</td>
+<td>testcases.TC2_Create_Edit_DeleteWorkType@75d4a5c2</td></tr>
+<tr>
+<td title='testcases.TC2_Create_Edit_DeleteWorkType.logout()'><b>logout</b><br>Test class: testcases.TC2_Create_Edit_DeleteWorkType<br/>
+<a href="#Output-1402979793" onClick='toggleBox("Output-1402979793", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1402979793" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1402979793">
+Logged Out Successfully<br/>
+</div>
+</td>
+<td></td>
+<td>1</td>
+<td>testcases.TC2_Create_Edit_DeleteWorkType@75d4a5c2</td></tr>
+<tr>
+<td title='testcases.TC3_Create_Edit_DeleteLeave.create_Leave()'><b>create_Leave</b><br>Test class: testcases.TC3_Create_Edit_DeleteLeave<br/>
+<a href="#Output-1336758691" onClick='toggleBox("Output-1336758691", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1336758691" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1336758691">
+Navigated to Home Page<br/>
+Leave Added: Personal<br/>
+</div>
+</td>
+<td></td>
+<td>14</td>
+<td>testcases.TC3_Create_Edit_DeleteLeave@557caf28</td></tr>
+<tr>
+<td title='testcases.TC1_Create_Edit_DeleteCustomer.edit_customer()'><b>edit_customer</b><br>Test class: testcases.TC1_Create_Edit_DeleteCustomer<br/>
+<a href="#Output-2066213108" onClick='toggleBox("Output-2066213108", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2066213108" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2066213108">
+Customer Edited: Abhijit<br/>
+</div>
+</td>
+<td></td>
+<td>4</td>
+<td>testcases.TC1_Create_Edit_DeleteCustomer@4afcd809</td></tr>
+<tr>
+<td title='testcases.TC1_Create_Edit_DeleteCustomer.logout()'><b>logout</b><br>Test class: testcases.TC1_Create_Edit_DeleteCustomer<br/>
+<a href="#Output-1681730990" onClick='toggleBox("Output-1681730990", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1681730990" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1681730990">
+Logged Out Successfully<br/>
+</div>
+</td>
+<td></td>
+<td>1</td>
+<td>testcases.TC1_Create_Edit_DeleteCustomer@4afcd809</td></tr>
+<tr>
+<td title='testcases.TC4_Create_Edit_DeleteUser.logout()'><b>logout</b><br>Test class: testcases.TC4_Create_Edit_DeleteUser<br/>
+<a href="#Output-1327478824" onClick='toggleBox("Output-1327478824", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1327478824" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1327478824">
+Logged Out Successfully<br/>
+</div>
+</td>
+<td></td>
+<td>1</td>
+<td>testcases.TC4_Create_Edit_DeleteUser@7c7a06ec</td></tr>
+<tr>
+<td title='testcases.TC4_Create_Edit_DeleteUser.delete_User()'><b>delete_User</b><br>Test class: testcases.TC4_Create_Edit_DeleteUser<br/>
+<a href="#Output-143357682" onClick='toggleBox("Output-143357682", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-143357682" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-143357682">
+text of alert is : Are you sure you want to delete this user account?<br/>
+</div>
+</td>
+<td></td>
+<td>2</td>
+<td>testcases.TC4_Create_Edit_DeleteUser@7c7a06ec</td></tr>
+<tr>
+<td title='testcases.TC1_Create_Edit_DeleteCustomer.login()'><b>login</b><br>Test class: testcases.TC1_Create_Edit_DeleteCustomer<br/>
+<a href="#Output-784556863" onClick='toggleBox("Output-784556863", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-784556863" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-784556863">
+titles are matching<br/>
+</div>
+</td>
+<td></td>
+<td>1</td>
+<td>testcases.TC1_Create_Edit_DeleteCustomer@4afcd809</td></tr>
+<tr>
+<td title='testcases.TC1_Create_Edit_DeleteCustomer.delete_Customer()'><b>delete_Customer</b><br>Test class: testcases.TC1_Create_Edit_DeleteCustomer<br/>
+<a href="#Output-789315095" onClick='toggleBox("Output-789315095", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-789315095" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-789315095">
+Customer Deleted: Abhijit<br/>
+</div>
+</td>
+<td></td>
+<td>5</td>
+<td>testcases.TC1_Create_Edit_DeleteCustomer@4afcd809</td></tr>
+<tr>
+<td title='testcases.TC2_Create_Edit_DeleteWorkType.delete_Work()'><b>delete_Work</b><br>Test class: testcases.TC2_Create_Edit_DeleteWorkType<br/>
+<a href="#Output-454547627" onClick='toggleBox("Output-454547627", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-454547627" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-454547627">
+Work is Deleted:- ASSIGNMENT<br/>
+</div>
+</td>
+<td></td>
+<td>5</td>
+<td>testcases.TC2_Create_Edit_DeleteWorkType@75d4a5c2</td></tr>
+<tr>
+<td title='testcases.TC3_Create_Edit_DeleteLeave.login()'><b>login</b><br>Test class: testcases.TC3_Create_Edit_DeleteLeave<br/>
+<a href="#Output-1629595613" onClick='toggleBox("Output-1629595613", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1629595613" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1629595613">
+Navigated to Login Page<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testcases.TC3_Create_Edit_DeleteLeave@557caf28</td></tr>
+<tr>
+<td title='testcases.TC3_Create_Edit_DeleteLeave.edit_Leave()'><b>edit_Leave</b><br>Test class: testcases.TC3_Create_Edit_DeleteLeave<br/>
+<a href="#Output-235386075" onClick='toggleBox("Output-235386075", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-235386075" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-235386075">
+Leave Edited:- PERSONAL LEAVE<br/>
+</div>
+</td>
+<td></td>
+<td>4</td>
+<td>testcases.TC3_Create_Edit_DeleteLeave@557caf28</td></tr>
+</table><p>
+</body>
+</html>
